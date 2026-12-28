@@ -2,9 +2,9 @@
 
 Sistema de gestión de turnos para barbería desarrollado con Python y Django. Incluye autenticación de usuarios, gestión de servicios, reserva de turnos, panel de administración y diseño moderno con Bootstrap.
 
-## 🎥 Video demostración
+**[Ver el video de demostración](https://youtu.be/J5sVn7YxePs)**
 
-🔗https://youtu.be/J5sVn7YxePs
+**Stack:** Python, Django 6, SQLite, Bootstrap.
 
 ## 🚀 Características
 
@@ -41,17 +41,22 @@ Sistema de gestión de turnos para barbería desarrollado con Python y Django. I
    pip install -r requirements.txt
    ```
 
-4. **Configurar base de datos**
+4. **Variables de entorno (opcional)**
+
+   Para desarrollo local no hace falta nada. Fuera de tu máquina, definí `DJANGO_SECRET_KEY` con una clave propia y `DJANGO_DEBUG=False`.
+
+5. **Configurar base de datos** (desde la carpeta `src`, donde está `manage.py`)
    ```bash
+   cd src
    python manage.py migrate
    ```
 
-5. **Crear superusuario (opcional)**
+6. **Crear superusuario (opcional)**
    ```bash
    python manage.py createsuperuser
    ```
 
-6. **Ejecutar el servidor**
+7. **Ejecutar el servidor**
    ```bash
    python manage.py runserver
    ```
